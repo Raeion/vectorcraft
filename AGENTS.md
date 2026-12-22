@@ -9,7 +9,7 @@ Formerly **DrawCraft** (renamed 2026-10-01): old `.drawcraft` files and `"format
 2. Read `plan/STATUS.md` (local session notes, may lag the ROADMAP), then the task in `plan/execution-plan.md` §3 and the relevant `plan/architecture.md` section. Behaviour reference: public documentation only (see Clean-room below); `plan/illustrator/*.md` holds notes from it.
 3. Follow the autonomous operation protocol (`plan/execution-plan.md` §7): orient → plan → implement + test → verify → record → commit. Don't stop to ask unless §7 lists the decision as the user's.
 
-`plan/` is gitignored (local only).
+`plan/` is gitignored (local only). If those files are unavailable in this checkout, orient from the tracked [`ROADMAP.md`](ROADMAP.md), [`docs/development.md`](docs/development.md), and the relevant crate docs and tests. Continue work that is in scope and independently verifiable. Missing local notes are not permission to infer approvals or skip any verification gate; report missing context that blocks safe work.
 
 ## Non-negotiables
 - **Clean-room: never use Adobe software (absolute rule, from the project owner).** Adobe's Terms of Use forbid reverse engineering, including observing a program's inputs and outputs to recreate it. So:
